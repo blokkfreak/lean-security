@@ -24,8 +24,6 @@ Minimalistisches, ressourcenschonendes Sicherheits- und Härtungsplugin für Wor
 2. Plugin im WordPress-Backend unter **Plugins** aktivieren
 3. Gewünschte Schutzfunktionen unter **Lean Security** einschalten
 
-Das Plugin benötigt im Betrieb weder Composer noch npm/Node.js (Composer und `phpcs` in `composer.json` dienen ausschließlich Entwicklung und CI).
-
 ## Entwickler-Hooks
 
 - `lean_security_client_ip` (Filter) erlaubt das Übergeben einer vertrauenswürdigen Client-IP hinter Reverse Proxys oder CDNs (Standard ist `REMOTE_ADDR`)
